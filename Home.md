@@ -1,4 +1,4 @@
-# **Santri SMP dan SMA Daarul Qur’an Ikuti Olimpiade Sains Nasional Tingkat Kabupaten 2025 **
+# Santri SMP dan SMA Daarul Qur’an Ikuti Olimpiade Sains Nasional Tingkat Kabupaten 2025
 ![](https://i.imgur.com/UXWmeer.jpeg)
 Cikarang, Juni 2025 – Semangat kompetisi dan kecintaan pada ilmu pengetahuan kembali menyala di kalangan santri Daarul Qur’an. Para siswa jenjang SMP dan SMA dari SMPS dan SMAS Daarul Qur’an Cikarang turut ambil bagian dalam ajang Olimpiade Sains Nasional (OSN) Tingkat Kabupaten 2025, yang digelar secara daring (online) pada dua waktu dan lokasi berbeda.
 
